@@ -1,5 +1,7 @@
 # Caderno Python
 
-Este é o exemplo de código em python:
+## Olá Mundo
+
+Este é o exemplo de código em python para exibir uma mensagem na tela:
 
 `print("Olá Mundo")`
