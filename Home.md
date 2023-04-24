@@ -12,4 +12,17 @@ No sistema operacional Windows o interpretador Python deverá ser instalado para
 
 Caso não tenha o interpretador Python instalado, faça a instalação, é um pré-requisito para poder construir programas e scripts em Python.
 
+Para entrar no prompt de comando do windows devo digitar cmd na barra de pesquisa do windows:
+
+`cmd`
+
+Para entrar no prompt do python digitar python:
+
+`python`
+
+Para sair do prompt do python digitar:
+
+`exit()`
+
+
 
