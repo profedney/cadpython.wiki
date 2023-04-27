@@ -39,26 +39,34 @@ https://github.com/profedney/cadpython/blob/main/4seramaior.py
 
 ## 3 - Game RENPY
 
-Questões:
+Questões:<br/>
 
-3.1 - O que é RENPY?
 
-R:
+3.1 ** O que é RENPY?**<br/>
 
-3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+R: o renpy é uma visual novel.<br/>
 
-R:
 
-3.3 - Qual o comando para criar um novo personagem?
+3.2 - **Como Fazemos para instalar e criar um novo jogo no RENPY?**<br/>
 
-R:
 
-3.4 - Como exibir a fala do personagem?
+R: acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game. <br/>
 
-R:
+
+3.3 **- Qual o comando para criar um novo personagem?**<br/>
 
 
 
+R: `define i = Character('nome')`<br/>
+` define s = Character('nome')`<br/>
+
+3.4 - Como exibir a fala do personagem?<br/>
+
+
+R: é preciso anunciar qual personagem vai falar usando comando: <br/>
+
+`show ` nome do personagem <br/>
+em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de  aspas a fala 
 
 
 
