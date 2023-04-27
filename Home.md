@@ -44,7 +44,7 @@ Questões:<br/>
 
 3.1 ** O que é RENPY?**<br/>
 
-R: o renpy é uma visual novel.<br/>
+R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
 
 
 3.2 - **Como Fazemos para instalar e criar um novo jogo no RENPY?**<br/>
