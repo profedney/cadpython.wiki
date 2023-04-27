@@ -45,6 +45,9 @@ Questões:
 
 R:
 
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+
 
 
 
