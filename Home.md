@@ -39,6 +39,13 @@ https://github.com/profedney/cadpython/blob/main/4seramaior.py
 
 ## 3 - Game RENPY
 
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+
 
 
 
