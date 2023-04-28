@@ -71,9 +71,9 @@ R: É preciso anunciar qual personagem vai falar usando a letra definida
 
     f "olá eu sou o Fulano. Qual seu nome?"
 
-    `c "Meu nome é Ciclano, prazer em conhece-lo Fulano"`
+    c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
 
-    `"Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"`
+    "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
 
 
     
