@@ -58,9 +58,10 @@ R: Acessamos o site oficial do renpy -> https://www.renpy.org/, realizamos o dow
 
 
 R: 
-`define f = Character('Fulano')`
 
-` define c = Character('Ciclano')`
+     define f = Character('Fulano')
+
+     define c = Character('Ciclano')
 
 3.4 - Como exibir a fala do personagem?<br/>
 
