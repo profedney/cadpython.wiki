@@ -78,7 +78,9 @@ R: É preciso anunciar qual personagem vai falar usando a letra definida
 
 ## 4 - Menu interativo RENPY
 
-4.1 - Como Criar um menu interativo na Engine RENPY?
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:
 
 
 
