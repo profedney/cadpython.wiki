@@ -57,16 +57,23 @@ R: acessamos o site oficial do renpy, realizamos o download, em seguida, descomp
 
 
 
-R: `define i = Character('nome')`<br/>
-` define s = Character('nome')`<br/>
+R: `define f = Character('Fulano')`<br/>
+` define c = Character('Ciclano')`<br/>
 
 3.4 - Como exibir a fala do personagem?<br/>
 
 
-R: é preciso anunciar qual personagem vai falar usando comando: <br/>
+R: É preciso anunciar qual personagem vai falar usando comando usando a letra definida
 
-`show ` nome do personagem <br/>
-em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de  aspas a fala 
+`label start:`
+
+    `f "olá eu sou o Fulano. Qual seu nome?"`
+
+    `c "Meu nome é Ciclano, prazer em conhece-lo Fulano"`
+
+    `"Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"`
+
+    
 
 
 
