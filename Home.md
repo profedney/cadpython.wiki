@@ -66,9 +66,13 @@ R: `define f = Character('Fulano')`<br/>
 R: É preciso anunciar qual personagem vai falar usando comando usando a letra definida
 
 `label start:`
+
     `f "olá eu sou o Fulano. Qual seu nome?"`
+
     `c "Meu nome é Ciclano, prazer em conhece-lo Fulano"`
+
     `"Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"`
+
 
     
 
