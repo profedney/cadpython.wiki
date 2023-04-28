@@ -57,13 +57,15 @@ R: acessamos o site oficial do renpy, realizamos o download, em seguida, descomp
 
 
 
-R: `define f = Character('Fulano')`<br/>
-` define c = Character('Ciclano')`<br/>
+R: 
+`define f = Character('Fulano')`
+
+` define c = Character('Ciclano')`
 
 3.4 - Como exibir a fala do personagem?<br/>
 
 
-R: É preciso anunciar qual personagem vai falar usando comando usando a letra definida
+R: É preciso anunciar qual personagem vai falar usando a letra definida
 
 `label start:`
 
