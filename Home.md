@@ -42,18 +42,18 @@ https://github.com/profedney/cadpython/blob/main/4seramaior.py
 Questões:<br/>
 
 
-3.1 ** O que é RENPY?**<br/>
+3.1 - O que é RENPY?
 
 R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
 
 
-3.2 - **Como Fazemos para instalar e criar um novo jogo no RENPY?**<br/>
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
 
-R: acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game. <br/>
+R: Acessamos o site oficial do renpy -> https://www.renpy.org/, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta e executamos renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no VS Code, ou outro editor de código, lá é possível fazer as mudanças e os acréscimos no game.
 
 
-3.3 **- Qual o comando para criar um novo personagem?**<br/>
+3.3 - Qual o comando para criar um novo personagem?
 
 
 
