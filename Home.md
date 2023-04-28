@@ -80,7 +80,7 @@ R: É preciso anunciar qual personagem vai falar usando a letra definida
 
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
-R:
+R: A `menu `declaração permite apresentar uma escolha ao jogador:
 
 
 
