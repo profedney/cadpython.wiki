@@ -140,6 +140,12 @@ C = 5 * ((F-32) / 9).
 
 R:  https://github.com/profedney/cadpython/blob/main/7seravogal.py
 
+## 6 - Listas em Python
+
+Para criar uma lista em python declare vários itens usando colchetes como no exemplo:
+
+`vogais=["a","e","i","o","u"]`
+
 
 
 
