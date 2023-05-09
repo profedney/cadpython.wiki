@@ -138,6 +138,8 @@ C = 5 * ((F-32) / 9).
 
 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
 
+R:  https://github.com/profedney/cadpython/blob/main/7seravogal.py
+
 
 
 
