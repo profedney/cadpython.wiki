@@ -120,6 +120,8 @@ r:https://github.com/profedney/cadpython/blob/main/5bemvindo.py
 
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius. 
 
+R: https://github.com/profedney/cadpython/blob/main/6f2c.py
+
 C = 5 * ((F-32) / 9).
 
 `f=input("Qual a temperatura em graus Fahrenheit? ")`
